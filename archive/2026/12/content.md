@@ -2,7 +2,7 @@
 
 ## Containerized complexity of our times (2026-12-03)
 
-I have to start by mentioning this entry I am writing is perhaps 10-20 years late, for it to actually be relevant for anything. I wrote a post last year about containers where I took a little dive into what containers are under the hood and probably is of better use of the reader’s time.
+I have to start by mentioning this entry I am writing is perhaps 10-20 years late, for it to actually be relevant for anything. I wrote a post last year about containers where I took a little dive into what containers are under the hood ([06/25](https://github.com/monchitos82/blog/blob/master/archive/2025/posts/content.md#containers-0625)) and probably is of better use of the reader’s time.
 
 Anyway, as I completed a task of moving things into IaC for containerizing a bunch of services I use, I stumbled upon some realization on how troubling it is to actually manage containers, especially their images.
 
@@ -16,7 +16,7 @@ Our incompetence around tooling has deprived us from using what the kernel maint
 
 As I said, this entry is irrelevant now that we have a ton of abstractions and machines running in God knows what, over God knows who, let alone the API and the managed mesh layers and the myriad of services around that will eventually just run a short lived instance of our piece of shit NodeJS unstable application.
 
-For what it's worth, I had fun building the plans. I had fun connecting the dots; even if it is overkill and useless to have everything OTEL and something Kafka or something Postgres, I had a ball, but I would never, in a million years, wish on doing all this again over some AWS/Azure hosted kubernetes cluster and spend days weeping over my shitty network issues, praying for Claude to be less incompetent than me and actually spit out a config that works. For now, I just get to push my changes and play prompting for solving the Advent of Code problems realizing my dream of ever doing software engineering again (nah) is cooked.
+For what it's worth, I had fun building the plans. I had fun connecting the dots; even if it is overkill and useless to have everything OTEL and something Kafka or something Postgres, I had a ball, but I would never, in a million years, wish on doing all this again over some AWS/Azure hosted kubernetes cluster and spend days weeping over my shitty network issues, praying for Claude to be less incompetent than me and actually spit out a config that works. For now, I just get to push my changes and play prompting for solving the [Advent of Code](https://adventofcode.com/2026) problems realizing my dream of ever doing software engineering again (nah) is cooked.
 
 ## Finding a way around (2026-12-01)
 
