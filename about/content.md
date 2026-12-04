@@ -1,5 +1,3 @@
-# About Me
-
 Hi, my name is Ramon, and this is my blog.
 
 I used to work as a Software Engineer | Systems Engineer | Site Reliability Engineer. My formal education is computer systems and I started my career in the Central Bank of Mexico and moved through different positions and industries until I had the privilege to work for a big tech company in California, USA in 2019. 
@@ -15,7 +13,7 @@ When I am not doing this, I am spending time with my family, fixing things at ho
 Not long ago, I tried growing my own greens, but my success is as limited as my gardening space.
 
 > [!NOTE]
-> I am open to a conversation, **no catch**. Whether you need some engineering's perspective or just talk with someone who's been around, feel free to throw me a message at the [issues section](https://github.com/monchitos82/blog/issues) of this repository, or send me an message via [LinkedIn](https://www.linkedin.com/in/ramongarciamx/).
+> I am open to a conversation, **no catch**. Whether you need some engineering's perspective or just talk with someone who's been around, feel free to throw me a message at the [issues section](https://github.com/monchitos82/blog/issues) of this repository.
 
 <div align="center" style="text-align: center;">
   <p>
