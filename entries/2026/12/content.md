@@ -2,7 +2,7 @@
 
 ## Containerized complexity of our times (2026-12-03)
 
-I have to start by mentioning this entry I am writing is perhaps 10-20 years late, for it to actually be relevant for anything. I wrote a post last year about containers where I took a little dive into what containers are under the hood ([06/25](https://github.com/monchitos82/blog/blob/master/archive/2025/posts/content.md#containers-0625)) and probably is of better use of the reader’s time.
+I have to start by mentioning this entry I am writing is perhaps 10-20 years late for it to actually be relevant or anything. I wrote a post last year about containers where I took a little dive into what containers are under the hood ([06/25](https://github.com/monchitos82/blog/blob/master/entries/2025/posts/content.md#containers-0625)) and probably is of better use of the reader’s time.
 
 Anyway, as I completed a task of moving things into IaC for containerizing a bunch of services I use, I stumbled upon some realization on how troubling it is to actually manage containers, especially their images.
 
