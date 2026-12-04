@@ -1,4 +1,6 @@
-# [↩](https://github.com/monchitos82/blog/tree/master)  About Me
+[↩](https://github.com/monchitos82/blog/tree/master)
+---
+# About Me
 
 Hi, my name is Ramon, and this is my blog.
 
