@@ -1,5 +1,19 @@
 # December 2026
 
+## Containerized complexity of our times (2026-12-03)
+
+I have to start by mentioning this entry I am writing perhaps 10-20 years later than it would actually be relevant for something. I had a post last year about containers where I took a little dive into what containers are under the hood and well, as I completed a task of moving things into IaC for containerizing a bunch of services I use, I stumbled upon some realization on how troubling it is to actually manage containers, especially their images.
+I rarely rebuild images unless the need calls for it, but I find that using them and managing them contributes to creating a recursive can of worms. Not that I care much about it at this point, after all, I use as I pull, but had I cared more, I’d have given up the manager and the simplicity in exchange for good practices and keeping the isolation. I know this last sentence is too convoluted, so let me put it in simple terms:
+
+Most of our pains when it comes to using what someone else has built (and even what we build ourselves) revolve around dependencies. You create software? Good luck making things from scratch. You did not? What are you using? Is it safe? Is it maintained? Is it up to your standards? Can you change it? Can you understand it? If this isn’t too much (it fucking is), you need to jump into the _rabbit hole_ and figure out the same for all the other bits. And all the other bits are already troubling when you remember there is still some work to do within your host machine…s. Maybe that’s why I dislike container orchestrators so much. They don’t make anything simple, they just abstract and put yet another layer of complexity and ignorance into your growing list of tasks. But we’re talking design here, and I won’t steer from the main idea, which is:
+
+The burden of taking care of all the pieces, well, grows as you add more pieces, and that is exactly what we do when we add the _engine_ and the images. Is it rootless? Is it tainted? Is it patched? Is it the official version?
+
+Our incompetence around tooling has deprived us from using what the kernel maintainers already provided, but that’s something else, although, knowing how to use a fucking cgroup is no small deal.
+
+As I said, this entry is irrelevant now that we have a ton of abstractions and machines running in God knows what, over God knows who, let alone the API and the managed mesh layers and the myriad of services around that will eventually just run a short lived instance of our piece of shit NodeJS unstable application. I had fun building the plans. I had fun connecting the dots; even if it is overkill and useless to have everything OTEL and something Kafka or something Postgres, I had a ball, but I would never, in a million years, wish on doing all this again over some AWS/Azure hosted kubernetes cluster and spend days weeping over my shitty network issues, praying for Claude to be less incompetent than me and actually spit out a config that works. For now, I just get to push my changes and play prompting for solving the Advent of Code problems realizing my dream of ever doing software engineering again (nah) is fucking done.
+
+
 ## Finding a way around (2026-12-01)
 
 So this is no hero story or me doing extensive engineering work, instead, this is me coping with my own ISP's incompetence and as the title says, finding a way around it.
