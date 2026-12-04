@@ -16,7 +16,7 @@ Our incompetence around tooling has deprived us from using what the kernel maint
 
 As I said, this entry is irrelevant now that we have a ton of abstractions and machines running in God knows what, over God knows who, let alone the API and the managed mesh layers and the myriad of services around that will eventually just run a short lived instance of our piece of shit NodeJS unstable application.
 
-For what it's worth, I had fun building the plans. I had fun connecting the dots; even if it is overkill and useless to have everything OTEL and something Kafka or something Postgres, I had a ball, but I would never, in a million years, wish on doing all this again over some AWS/Azure hosted kubernetes cluster and spend days weeping over my shitty network issues, praying for Claude to be less incompetent than me and actually spit out a config that works. For now, I just get to push my changes and play prompting for solving the Advent of Code problems realizing my dream of ever doing software engineering again (nah) is fucking done.
+For what it's worth, I had fun building the plans. I had fun connecting the dots; even if it is overkill and useless to have everything OTEL and something Kafka or something Postgres, I had a ball, but I would never, in a million years, wish on doing all this again over some AWS/Azure hosted kubernetes cluster and spend days weeping over my shitty network issues, praying for Claude to be less incompetent than me and actually spit out a config that works. For now, I just get to push my changes and play prompting for solving the Advent of Code problems realizing my dream of ever doing software engineering again (nah) is cooked.
 
 ## Finding a way around (2026-12-01)
 
